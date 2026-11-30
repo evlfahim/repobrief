@@ -10,3 +10,4 @@ export function createCore(): RepoBriefCore {
 
 export * from './ingest.js';
 export * from './issues.js';
+export * from './store.js';
