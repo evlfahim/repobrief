@@ -7,3 +7,5 @@ export interface RepoBriefCore {
 export function createCore(): RepoBriefCore {
   return { version: CORE_VERSION };
 }
+
+export * from './ingest.js';

@@ -1,0 +1,1 @@
+- 2026-11-30 08:30 Step 1 done: Set up npm workspaces monorepo: root package.json with packages/core (@repobrief/core, framework-agnostic TS package) and packages/web (@repobrief/web), shared tsconfig.base.json, vitest config, and a workspace smoke test. npm install succeeded; npm test passes (1 test).

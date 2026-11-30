@@ -1,0 +1,9 @@
+{
+  "name": "sample-repo",
+  "version": "1.0.0",
+  "description": "A tiny sample repo",
+  "scripts": {
+    "start": "node index.js",
+    "test": "vitest run"
+  }
+}
