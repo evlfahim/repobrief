@@ -26,7 +26,7 @@ VS Code extension later: thin wrapper that calls packages/core (ingest/search/su
 
 ## Steps
 - [x] 1. Set up pnpm/npm workspace with packages/core, packages/web and tests; run `npm test`
-- [ ] 2. Add packages/core with a `ingest(repoPath)` that reads README, docs, package.json/Makefile and git log; test with a fixture repo
+- [x] 2. Add packages/core with a `ingest(repoPath)` that reads README, docs, package.json/Makefile and git log; test with a fixture repo
 - [ ] 3. Add issue/PR summary via `git log` and optional `gh` CLI; test with fixture and missing-gh fallback
 - [ ] 4. Add SQLite/FTS5 store and `search(query)` over README/docs/commits/issues; test with fixture
 - [ ] 5. Add `summarize()` that produces purpose, run commands and setup steps from README/scripts; test output shape
