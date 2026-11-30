@@ -12,3 +12,4 @@ export * from './ingest.js';
 export * from './issues.js';
 export * from './store.js';
 export * from './summarize.js';
+export * from './freshness.js';

@@ -30,7 +30,7 @@ VS Code extension later: thin wrapper that calls packages/core (ingest/search/su
 - [x] 3. Add issue/PR summary via `git log` and optional `gh` CLI; test with fixture and missing-gh fallback
 - [x] 4. Add SQLite/FTS5 store and `search(query)` over README/docs/commits/issues; test with fixture
 - [x] 5. Add `summarize()` that produces purpose, run commands and setup steps from README/scripts; test output shape
-- [ ] 6. Add freshness metadata (HEAD sha, last ingest time) and render it in the page; test freshness fields
+- [x] 6. Add freshness metadata (HEAD sha, last ingest time) and render it in the page; test freshness fields
 - [ ] 7. Build packages/web local server serving the onboarding page and search endpoint; run `npm run dev`
 - [ ] 8. Add static HTML export command; test exported file contains purpose and run commands
 - [ ] 9. Add CLI entry `repobrief <path>` for ingest/search/export; test CLI smoke run
