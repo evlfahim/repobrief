@@ -1,6 +1,7 @@
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { join, relative, extname } from 'node:path';
 import { execFile } from 'node:child_process';
+import { fetchIssues, type IssueSummary } from './issues.js';
 import { promisify } from 'node:util';
 
 const execFileAsync = promisify(execFile);
@@ -33,6 +34,7 @@ export interface RepoIngest {
   makefile: string | null;
   commits: CommitInfo[];
   headSha: string | null;
+  issues: IssueSummary;
   ingestedAt: string;
 }
 
@@ -128,6 +130,7 @@ export async function ingest(repoPath: string): Promise<RepoIngest> {
     ?? await readTextIfExists(join(repoPath, 'makefile'));
 
   const [commits, head] = await Promise.all([gitLog(repoPath), headSha(repoPath)]);
+  const issues = await fetchIssues(repoPath, commits);
 
   return {
     repoPath,
@@ -137,6 +140,7 @@ export async function ingest(repoPath: string): Promise<RepoIngest> {
     makefile,
     commits,
     headSha: head,
+    issues,
     ingestedAt: new Date().toISOString(),
   };
 }
