@@ -10,7 +10,8 @@
   "scripts": {
     "test": "vitest run",
     "dev": "npm run dev --workspace packages/web",
-    "build": "npm run build --workspaces --if-present"
+    "build": "npm run build --workspaces --if-present",
+    "cli": "node packages/cli/bin/repobrief.mjs"
   },
   "devDependencies": {
     "tsx": "^4.23.15",
