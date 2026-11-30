@@ -1,0 +1,9 @@
+export const CORE_VERSION = '0.1.0';
+
+export interface RepoBriefCore {
+  version: string;
+}
+
+export function createCore(): RepoBriefCore {
+  return { version: CORE_VERSION };
+}

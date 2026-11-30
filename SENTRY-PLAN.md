@@ -25,7 +25,7 @@ TypeScript/Node.js monorepo: packages/core (ingest + summarize + search, no UI),
 VS Code extension later: thin wrapper that calls packages/core (ingest/search/summarize) and renders the same onboarding page in a webview; core stays UI-free
 
 ## Steps
-- [ ] 1. Set up pnpm/npm workspace with packages/core, packages/web and tests; run `npm test`
+- [x] 1. Set up pnpm/npm workspace with packages/core, packages/web and tests; run `npm test`
 - [ ] 2. Add packages/core with a `ingest(repoPath)` that reads README, docs, package.json/Makefile and git log; test with a fixture repo
 - [ ] 3. Add issue/PR summary via `git log` and optional `gh` CLI; test with fixture and missing-gh fallback
 - [ ] 4. Add SQLite/FTS5 store and `search(query)` over README/docs/commits/issues; test with fixture
